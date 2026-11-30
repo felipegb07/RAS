@@ -5,4 +5,4 @@ Este repositorio tiene la finalidad de emplear una herramienta que nos permita t
 ```
 ├── LICENSE
 └── README.md
-```|
+```

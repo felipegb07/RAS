@@ -1,0 +1,32 @@
+[1.478s] Invoking command in '/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/src/hovercraft_code': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hovercraft_code build --build-base /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build install --record /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log --single-version-externally-managed install_data
+[1.787s] running egg_info
+[1.787s] creating ../../build/hovercraft_code/hovercraft_code.egg-info
+[1.812s] writing ../../build/hovercraft_code/hovercraft_code.egg-info/PKG-INFO
+[1.812s] writing dependency_links to ../../build/hovercraft_code/hovercraft_code.egg-info/dependency_links.txt
+[1.813s] writing requirements to ../../build/hovercraft_code/hovercraft_code.egg-info/requires.txt
+[1.813s] writing top-level names to ../../build/hovercraft_code/hovercraft_code.egg-info/top_level.txt
+[1.813s] writing manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+[1.860s] reading manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+[1.861s] writing manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+[1.861s] running build
+[1.861s] running build_py
+[1.861s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build
+[1.861s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib
+[1.862s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code
+[1.862s] copying hovercraft_code/__init__.py -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code
+[1.862s] running install
+[1.868s] running install_lib
+[1.892s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code
+[1.892s] copying /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code/__init__.py -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code
+[1.892s] byte-compiling /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code/__init__.py to __init__.cpython-312.pyc
+[1.893s] running install_data
+[1.893s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index
+[1.893s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index/resource_index
+[1.893s] creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index/resource_index/packages
+[1.893s] copying resource/hovercraft_code -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index/resource_index/packages
+[1.893s] copying package.xml -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/hovercraft_code
+[1.893s] running install_egg_info
+[1.922s] Copying ../../build/hovercraft_code/hovercraft_code.egg-info to /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code-0.0.0-py3.12.egg-info
+[1.922s] running install_scripts
+[2.082s] writing list of installed files to '/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log'
+[2.118s] Invoked command in '/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/src/hovercraft_code' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hovercraft_code build --build-base /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build install --record /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log --single-version-externally-managed install_data

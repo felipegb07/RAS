@@ -1,0 +1,30 @@
+running egg_info
+creating ../../build/hovercraft_code/hovercraft_code.egg-info
+writing ../../build/hovercraft_code/hovercraft_code.egg-info/PKG-INFO
+writing dependency_links to ../../build/hovercraft_code/hovercraft_code.egg-info/dependency_links.txt
+writing requirements to ../../build/hovercraft_code/hovercraft_code.egg-info/requires.txt
+writing top-level names to ../../build/hovercraft_code/hovercraft_code.egg-info/top_level.txt
+writing manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+reading manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+writing manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code
+copying hovercraft_code/__init__.py -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code
+running install
+running install_lib
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code
+copying /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code/__init__.py -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code
+byte-compiling /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index/resource_index
+creating /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index/resource_index/packages
+copying resource/hovercraft_code -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/ament_index/resource_index/packages
+copying package.xml -> /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/share/hovercraft_code
+running install_egg_info
+Copying ../../build/hovercraft_code/hovercraft_code.egg-info to /home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/ras220/Escritorio/ROS1J/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log'

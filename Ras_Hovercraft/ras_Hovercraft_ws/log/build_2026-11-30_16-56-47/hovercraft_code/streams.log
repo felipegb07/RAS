@@ -1,0 +1,24 @@
+[1.710s] Invoking command in '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/src/hovercraft_code': PYTHONPATH=/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hovercraft_code build --build-base /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build install --record /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log --install-scripts $base/lib/hovercraft_code --single-version-externally-managed install_data
+[2.038s] running egg_info
+[2.065s] writing ../../build/hovercraft_code/hovercraft_code.egg-info/PKG-INFO
+[2.066s] writing dependency_links to ../../build/hovercraft_code/hovercraft_code.egg-info/dependency_links.txt
+[2.067s] writing entry points to ../../build/hovercraft_code/hovercraft_code.egg-info/entry_points.txt
+[2.067s] writing requirements to ../../build/hovercraft_code/hovercraft_code.egg-info/requires.txt
+[2.067s] writing top-level names to ../../build/hovercraft_code/hovercraft_code.egg-info/top_level.txt
+[2.136s] reading manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+[2.139s] writing manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+[2.139s] running build
+[2.139s] running build_py
+[2.140s] copying hovercraft_code/wifi_transmitter.py -> /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code
+[2.141s] running install
+[2.149s] running install_lib
+[2.176s] copying /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code/wifi_transmitter.py -> /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code
+[2.178s] byte-compiling /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code/wifi_transmitter.py to wifi_transmitter.cpython-312.pyc
+[2.180s] running install_data
+[2.182s] running install_egg_info
+[2.212s] removing '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code-0.0.0-py3.12.egg-info' (and everything under it)
+[2.213s] Copying ../../build/hovercraft_code/hovercraft_code.egg-info to /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code-0.0.0-py3.12.egg-info
+[2.217s] running install_scripts
+[2.419s] Installing wifi_transmitter script to /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/hovercraft_code
+[2.420s] writing list of installed files to '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log'
+[2.483s] Invoked command in '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/src/hovercraft_code' returned '0': PYTHONPATH=/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hovercraft_code build --build-base /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build install --record /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log --install-scripts $base/lib/hovercraft_code --single-version-externally-managed install_data

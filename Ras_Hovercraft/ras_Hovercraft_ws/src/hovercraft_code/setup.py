@@ -19,10 +19,8 @@ setup(
     license='TODO: License declaration',
     tests_require=['pytest'],
     entry_points={
-        'console_scripts': 
-            ['wifi_transmitter = hovercraft_code.wifi_transmitter:main',
-            'wifi_receiver = hovercraft_code.wifi_receiver:main',
-
+    'console_scripts': [
+        'wifi_transmitter = hovercraft_code.wifi_transmitter:main',
         ],
     },
 )

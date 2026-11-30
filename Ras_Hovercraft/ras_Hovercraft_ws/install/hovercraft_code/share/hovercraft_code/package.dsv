@@ -4,3 +4,6 @@ source;share/hovercraft_code/hook/pythonpath.sh
 source;share/hovercraft_code/hook/ament_prefix_path.ps1
 source;share/hovercraft_code/hook/ament_prefix_path.dsv
 source;share/hovercraft_code/hook/ament_prefix_path.sh
+source;../../build/hovercraft_code/share/hovercraft_code/hook/pythonpath_develop.ps1
+source;../../build/hovercraft_code/share/hovercraft_code/hook/pythonpath_develop.dsv
+source;../../build/hovercraft_code/share/hovercraft_code/hook/pythonpath_develop.sh

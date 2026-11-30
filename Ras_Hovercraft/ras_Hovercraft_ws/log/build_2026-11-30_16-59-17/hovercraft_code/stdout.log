@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing hovercraft_code.egg-info/PKG-INFO
+writing dependency_links to hovercraft_code.egg-info/dependency_links.txt
+writing entry points to hovercraft_code.egg-info/entry_points.txt
+writing requirements to hovercraft_code.egg-info/requires.txt
+writing top-level names to hovercraft_code.egg-info/top_level.txt
+reading manifest file 'hovercraft_code.egg-info/SOURCES.txt'
+writing manifest file 'hovercraft_code.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft-code.egg-link (link to .)
+Installing wifi_transmitter script to /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/hovercraft_code
+
+Installed /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code
+running symlink_data

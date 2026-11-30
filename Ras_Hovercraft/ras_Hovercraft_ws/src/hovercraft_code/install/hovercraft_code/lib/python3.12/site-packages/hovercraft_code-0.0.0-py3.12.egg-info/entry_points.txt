@@ -1,0 +1,2 @@
+[console_scripts]
+wifi_transmitter = hovercraft_code.wifi_transmitter:main

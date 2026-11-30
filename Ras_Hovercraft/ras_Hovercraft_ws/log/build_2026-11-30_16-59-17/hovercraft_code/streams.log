@@ -1,0 +1,17 @@
+[1.547s] Invoking command in '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code': PYTHONPATH=/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build --no-deps symlink_data
+[1.990s] running develop
+[2.273s] running egg_info
+[2.303s] writing hovercraft_code.egg-info/PKG-INFO
+[2.305s] writing dependency_links to hovercraft_code.egg-info/dependency_links.txt
+[2.305s] writing entry points to hovercraft_code.egg-info/entry_points.txt
+[2.305s] writing requirements to hovercraft_code.egg-info/requires.txt
+[2.305s] writing top-level names to hovercraft_code.egg-info/top_level.txt
+[2.364s] reading manifest file 'hovercraft_code.egg-info/SOURCES.txt'
+[2.365s] writing manifest file 'hovercraft_code.egg-info/SOURCES.txt'
+[2.394s] running build_ext
+[2.394s] Creating /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft-code.egg-link (link to .)
+[2.395s] Installing wifi_transmitter script to /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/hovercraft_code
+[2.395s] 
+[2.395s] Installed /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code
+[2.395s] running symlink_data
+[2.448s] Invoked command in '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code' returned '0': PYTHONPATH=/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build --no-deps symlink_data

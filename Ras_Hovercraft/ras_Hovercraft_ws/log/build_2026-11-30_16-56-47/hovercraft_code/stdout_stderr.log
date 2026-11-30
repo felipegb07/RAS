@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/hovercraft_code/hovercraft_code.egg-info/PKG-INFO
+writing dependency_links to ../../build/hovercraft_code/hovercraft_code.egg-info/dependency_links.txt
+writing entry points to ../../build/hovercraft_code/hovercraft_code.egg-info/entry_points.txt
+writing requirements to ../../build/hovercraft_code/hovercraft_code.egg-info/requires.txt
+writing top-level names to ../../build/hovercraft_code/hovercraft_code.egg-info/top_level.txt
+reading manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+writing manifest file '../../build/hovercraft_code/hovercraft_code.egg-info/SOURCES.txt'
+running build
+running build_py
+copying hovercraft_code/wifi_transmitter.py -> /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code
+running install
+running install_lib
+copying /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/build/lib/hovercraft_code/wifi_transmitter.py -> /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code
+byte-compiling /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code/wifi_transmitter.py to wifi_transmitter.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/hovercraft_code/hovercraft_code.egg-info to /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/python3.12/site-packages/hovercraft_code-0.0.0-py3.12.egg-info
+running install_scripts
+Installing wifi_transmitter script to /home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/install/hovercraft_code/lib/hovercraft_code
+writing list of installed files to '/home/felipe/Proyecto_HC/RAS/Ras_Hovercraft/ras_Hovercraft_ws/build/hovercraft_code/install.log'

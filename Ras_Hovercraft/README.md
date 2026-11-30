@@ -19,6 +19,10 @@ Aquí se hace la implementación de los componentes haciendo uso del software ti
 ### Código nodos ROS y Platformio
 Aquí se hace la implementación de la ruta hacia los códigos que se cargarán en la ESP32, de tal manera que se puede hacer el proceso de los controladores.
 
+#### Código en cpp para platformio `ESP32_HOVERC.cpp`
+Se hace la implementación de librerías de wifi y esp32, de tal manera que se pueda establecer la conexión haciendo uso de el modelo de publicador suscriptor.
+
+Posteriormente se hace la implementación del servio, de tal manera 
 ---
 
 ## Elementos generales para la implementación de los nodos
